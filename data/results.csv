@@ -1,0 +1,14 @@
+,validation MAE (beds),test MAE (beds),better than the rule (%)
+Voting (ridge + forest + boosting),19.47,17.37,14.61
+Random Forest,19.4,17.39,14.55
+Extra-Trees,19.41,17.41,14.44
+Stacking,19.72,17.41,14.44
+XGBoost,19.53,17.42,14.4
+Gradient boosting,19.43,17.49,14.05
+HistGradientBoosting,19.48,17.53,13.87
+Bagging (300 trees),19.46,17.55,13.74
+Ridge (linear model),20.23,17.99,11.57
+AdaBoost,20.69,18.48,9.2
+Rule: next week = today,22.82,20.35,0.0
+Rule: mean of the last 7 days,22.92,20.38,-0.17
+One decision tree,25.55,23.04,-13.25
